@@ -63,6 +63,30 @@ ssh://<target-ip> : Specifies the service and the target machine's IP address.
 
 Step 3: Retrieve the Password
 Once Hydra runs through the list, it will successfully test and output the correct password on your screen. You can then use that exact password to answer the question.<br>
+<img width="801" height="454" alt="image" src="https://github.com/user-attachments/assets/44082a28-0a0b-4bfe-976e-bcb666029332" /> <br>
+
+The answer is RedDr4gonSynd1cat3
+<br>
+<img width="312" height="153" alt="image" src="https://github.com/user-attachments/assets/876ac9c2-b65f-498e-9b20-28c5565ec429" /> <br>
+
+Question 5-user.txt
+<br>
+Now we use ssh lin@{ip_address} <br>
+<img width="969" height="629" alt="image" src="https://github.com/user-attachments/assets/8601cfde-f634-4b21-a8da-3861d089d4f8" /> <br>
+then list all <br>
+<img width="519" height="120" alt="image" src="https://github.com/user-attachments/assets/d3873279-e2ca-4cee-91b7-305a525d76d6" /> <br>
+so the answer is THM{CR1M3_SyNd1C4T3}. <br>
+<img width="353" height="161" alt="image" src="https://github.com/user-attachments/assets/64f66e77-bb7a-4f3d-b8ae-68d198b15e6c" /> <br>
+ Question 6-root.txt <br>
+ To answer this question, we use command sudo tar -cf /dev/null /dev/null --checkpoint=1 --checkpoint-action=exec=/bin/sh <br>
+ <img width="807" height="281" alt="image" src="https://github.com/user-attachments/assets/2bb49f34-db40-4ab2-a030-d032f7acd169" /> <br>
+ The answer is THM{80UN7Y_h4cK3r}.
+
+
+
+
+
+
 
 
 
