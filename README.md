@@ -31,7 +31,12 @@ Then type exit
 <br>
 <img width="811" height="506" alt="image" src="https://github.com/user-attachments/assets/e99a2ca7-f4a2-44bc-a0fb-653ed17cf724" /> <br>
 Type ls <br>
-<img width="726" height="223" alt="image" src="https://github.com/user-attachments/assets/ae0be8d5-2b54-477d-89eb-eb5ea5329822" />
+<img width="726" height="223" alt="image" src="https://github.com/user-attachments/assets/ae0be8d5-2b54-477d-89eb-eb5ea5329822" /> <br>
+Type cat task.txt
+<br>
+<img width="422" height="144" alt="image" src="https://github.com/user-attachments/assets/9da953cb-3453-443d-986b-6c234f9478a3" /> <br>
+So the answer is Lin <br>
+
 
 
 
