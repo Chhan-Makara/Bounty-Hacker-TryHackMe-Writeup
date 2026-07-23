@@ -81,6 +81,9 @@ so the answer is THM{CR1M3_SyNd1C4T3}. <br>
  To answer this question, we use command sudo tar -cf /dev/null /dev/null --checkpoint=1 --checkpoint-action=exec=/bin/sh <br>
  <img width="807" height="281" alt="image" src="https://github.com/user-attachments/assets/2bb49f34-db40-4ab2-a030-d032f7acd169" /> <br>
  The answer is THM{80UN7Y_h4cK3r}.
+ <br>
+ <img width="327" height="152" alt="image" src="https://github.com/user-attachments/assets/d3baa57f-a7ce-4094-8298-90b0c6adf536" />
+
 
 
 
