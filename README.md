@@ -23,7 +23,7 @@ we see have 3 ports open <br>
 <img width="813" height="389" alt="image" src="https://github.com/user-attachments/assets/51fcd54a-8872-425c-a217-2f8da20fecff" /> <br>
 Then I use command ftp {ip_address} and then type Name: anonymous, Password click Enter <br>
 <img width="423" height="167" alt="image" src="https://github.com/user-attachments/assets/d75610ce-e090-4a18-bc87-2067b7818eb0" /> <br>
-After then, type ls to show all 
+After then, type ls to show all <br>
 <img width="661" height="321" alt="image" src="https://github.com/user-attachments/assets/3c1e130e-00a6-4cd0-b162-fa805e6eb7aa" /> <br>
 
 <img width="798" height="506" alt="image" src="https://github.com/user-attachments/assets/2f84b7a7-7bcd-4719-857a-61f83d932271" /> <br>
