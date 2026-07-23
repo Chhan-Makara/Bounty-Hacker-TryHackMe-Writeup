@@ -27,6 +27,13 @@ After then, type ls to show all <br>
 <img width="661" height="321" alt="image" src="https://github.com/user-attachments/assets/3c1e130e-00a6-4cd0-b162-fa805e6eb7aa" /> <br>
 
 <img width="798" height="506" alt="image" src="https://github.com/user-attachments/assets/2f84b7a7-7bcd-4719-857a-61f83d932271" /> <br>
+Then type exit
+<br>
+<img width="811" height="506" alt="image" src="https://github.com/user-attachments/assets/e99a2ca7-f4a2-44bc-a0fb-653ed17cf724" /> <br>
+Type ls <br>
+<img width="726" height="223" alt="image" src="https://github.com/user-attachments/assets/ae0be8d5-2b54-477d-89eb-eb5ea5329822" />
+
+
 
 
 
