@@ -36,6 +36,35 @@ Type cat task.txt
 <br>
 <img width="422" height="144" alt="image" src="https://github.com/user-attachments/assets/9da953cb-3453-443d-986b-6c234f9478a3" /> <br>
 So the answer is Lin <br>
+<img width="320" height="161" alt="image" src="https://github.com/user-attachments/assets/f9879650-35e3-4354-921e-34e638804885" /> <br>
+Question 3-What service can you bruteforce with the text file found? <br>
+The answer is ssh. <br>
+<img width="409" height="155" alt="image" src="https://github.com/user-attachments/assets/64c06f56-e6b9-4743-8f45-5b7a12f296a7" /> <br>
+Question 4-What is the users password? <br>
+To solve the question "What is the users password?", you need to use a tool called Hydra to brute-force the SSH service using the text file (wordlist) you downloaded from the FTP server.
+
+Here is how you can do it step-by-step:
+
+Step 1: Identify the Username and Wordlist
+Username: Found in the task.txt file (from the previous question).
+
+Wordlist: The text file containing passwords downloaded from FTP (e.g., locks.txt).
+
+Step 2: Use Hydra to Brute-Force SSH
+Run the following Hydra command in your terminal to crack the password:
+
+Bash
+hydra -l <username> -P <path-to-locks.txt> ssh://<target-ip>
+-l <username> : Specifies the target username found in the task list.
+
+-P <path-to-locks.txt> : Specifies the wordlist file containing potential passwords.
+
+ssh://<target-ip> : Specifies the service and the target machine's IP address.
+
+Step 3: Retrieve the Password
+Once Hydra runs through the list, it will successfully test and output the correct password on your screen. You can then use that exact password to answer the question.
+
+
 
 
 
