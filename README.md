@@ -11,14 +11,15 @@ ou were boasting on and on about your elite hacker skills in the bar and a few B
 <br>
 Answer the questions below
 <br>
-Question 1-Deploy the machine.
+Question 1-Deploy the machine.<br>
+question 2-Find open ports on the machine <br>
 <br>
 <img width="332" height="302" alt="image" src="https://github.com/user-attachments/assets/8ca07a57-ef95-4cf5-9c33-277ae323835d" />
 <br>
-question 2-Find open ports on the machine <br>
+
 question 3-Who wrote the task list? <br>
 Firstly, we need to use command nmap -sV {Ip_address} <br>
-we see have 3 ports open
+we see have 3 ports open <br>
 <img width="813" height="389" alt="image" src="https://github.com/user-attachments/assets/51fcd54a-8872-425c-a217-2f8da20fecff" /> <br>
 
 
